@@ -59,3 +59,7 @@ Our frontend is written in typescript on React. The website is also a Progressiv
 - Teaser demo tweet: https://twitter.com/benthecarman/status/1595395624010190850
 
 ## Video Pitch
+
+## Acknowledgements 
+
+Huge thanks to Voltage and TBC for supporting this work! Also for the BDK and LDK teams that have helped a lot for technical issues that arose. And of course for the bolt.fun supporters and organizers! 
