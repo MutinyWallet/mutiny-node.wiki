@@ -20,7 +20,7 @@ Of course, we don't have to stay in the web page. This could be a browser extens
 
 
 ## Team
-Tony Giorgio:
+[Tony Giorgio](https://github.com/TonyGiorgio):
 I'm a lightning developer. I focus on lightning privacy and security. I previously built a lot of lightning infrastructure at BottlePay and Impervious. Now I'm doing research and open-source work at Voltage.
 
 [Paul Miller](https://twitter.com/futurepaul/):
@@ -31,7 +31,7 @@ I have been doing open-source bitcoin work for about 4 years. I'm the lead dev a
 
 ## Technology
 
-All of the node logic is written in Rust and compiled to wasm so we can load it into the frontend application. We use the [BDK library]() for the onchain logic and we use the [LDK library]() for the lightning logic.
+All of the node logic is written in Rust and compiled to wasm so we can load it into the frontend application. We use the [BDK library](https://github.com/bitcoindevkit/bdk) for the onchain logic and we use the [LDK library](https://lightningdevkit.org) for the lightning logic.
 
 Our frontend is written in typescript on React. The website is also a Progressive Web App that may be "installed" to the device to take advantage of some PWA features that normal websites don't have, like background processing when you swipe away from the app on your phone. 
 
