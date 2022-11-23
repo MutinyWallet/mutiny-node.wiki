@@ -54,7 +54,8 @@ Our frontend is written in typescript on React. The website is also a Progressiv
 - PPP Week 4: https://makers.bolt.fun/story/ppps-mutiny-web-week-4-builders-keep-building--384
 - PPP Week 5: https://makers.bolt.fun/story/mutiny-ppps-week-5--413
 - Project page: https://mutinywallet.com
-- Working mainnet demo: https:://reckless.mutinywallet.com
+- Working mainnet demo: https://reckless.mutinywallet.com
 - Mutiny Community matrix chat: https://matrix.to/#/#mutiny-community:lightninghackers.com
+- Teaser demo tweet: https://twitter.com/benthecarman/status/1595395624010190850
 
 ## Video Pitch
