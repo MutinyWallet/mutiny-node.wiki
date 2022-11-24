@@ -60,6 +60,8 @@ Our frontend is written in typescript on React. The website is also a Progressiv
 
 ## Video Pitch
 
+https://www.youtube.com/watch?v=V78OSC6uhhE
+
 ## Acknowledgements 
 
 Huge thanks to Voltage and The Bitcoin Company for supporting this work! Also for the BDK and LDK teams that have helped a lot for technical issues that arose. And of course for the bolt.fun supporters and organizers! 
