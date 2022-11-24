@@ -12,7 +12,7 @@ Lightning is a fast, private, cheap, and self-sovereign payment system... if you
 
 Unfortunately, Lightning has a lot of inherent complexity: nodes, private keys, on-chain funds, peers, inbound and outbound liquidity, HTLC backups, and routing just to name some of the pieces.
 
-Wallets need to paper over some of this complexity or remain forever niche. Many lightning wallets make compromises on privacy, cost, or self-sovereignty to deliver fast payments and an easy UX. For instance, Muun uses on-chain transactions for many of the "lightning" payments and passes on the fees to the user. Blue Wallet and Wallet of Satoshi are custodial wallets, at least by default. Strike and Cash App are fully KYC. Node solutions like Umbrel let your run your lightning node at home and control it with an app like Zeus, but there's a steep setup cost.
+Wallets need to paper over some of this complexity or remain forever niche. Many lightning wallets make compromises on privacy, cost, or self-sovereignty to deliver fast payments and an easy UX. For instance, Muun uses on-chain transactions for many of the "lightning" payments and passes on the fees to the user. Blue Wallet and Wallet of Satoshi are custodial wallets, at least by default. Strike and Cash App require full KYC. Node solutions like Umbrel let your run your lightning node at home and control it with an app like Zeus, but there's a steep setup cost.
 
 By starting with a node in the browser, we're engaging with the hard part first: how do you get your lightning node?
 
@@ -31,7 +31,7 @@ I have been doing open-source bitcoin work for about 4 years. I'm the lead dev a
 
 ## Technology
 
-All of the node logic is written in Rust and compiled to wasm so we can load it into the frontend application. We use the [BDK library](https://github.com/bitcoindevkit/bdk) for the onchain logic and we use the [LDK library](https://lightningdevkit.org) for the lightning logic.
+All of the node logic is written in Rust and compiled to wasm so we can load it into the frontend application. We use the [BDK library](https://github.com/bitcoindevkit/bdk) for the on-chain logic and we use the [LDK library](https://lightningdevkit.org) for the lightning logic.
 
 Our frontend is written in typescript on React. The website is also a Progressive Web App that may be "installed" to the device to take advantage of some PWA features that normal websites don't have, like background processing when you swipe away from the app on your phone. 
 
@@ -62,4 +62,4 @@ Our frontend is written in typescript on React. The website is also a Progressiv
 
 ## Acknowledgements 
 
-Huge thanks to Voltage and TBC for supporting this work! Also for the BDK and LDK teams that have helped a lot for technical issues that arose. And of course for the bolt.fun supporters and organizers! 
+Huge thanks to Voltage and The Bitcoin Company for supporting this work! Also for the BDK and LDK teams that have helped a lot for technical issues that arose. And of course for the bolt.fun supporters and organizers! 
